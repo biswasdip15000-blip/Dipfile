@@ -1,0 +1,5 @@
+{
+  "name": "My Muntly program",
+  "description": "A modern, app-like personal finance dashboard for tracking monthly expenses and earnings with real-time analytics and data persistence.",
+  "requestFramePermissions": []
+}
